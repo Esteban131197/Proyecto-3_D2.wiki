@@ -1,1 +1,1 @@
-![](https://github.com/Esteban131197/Proyecto-3_D2/blob/master/rest.png)
+![](https://github.com/Esteban131197/Proyecto-3_D2/blob/master/Images/rest.png)
