@@ -2,4 +2,4 @@
 
 ## Desarrollado por:
 ### Esteban Morales 2018171928
-### Brayan Solano 2017...
+### Brayan Solano 2017239549
