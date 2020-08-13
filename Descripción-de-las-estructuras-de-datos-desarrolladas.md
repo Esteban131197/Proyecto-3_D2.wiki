@@ -1,6 +1,6 @@
 # Base de datos: 
 
-Base de datos atraves de MySQL.
+**Base de datos atraves de MySQL.**
 
 Dentro de una base de datos, los datos relacionados se agrupan en tablas, cada una de ellas consiste en filas (también llamadas "tuplas") y columnas, como una hoja de cálculo.
 
