@@ -1,1 +1,5 @@
-Welcome to the Proyecto-3_D2 wiki!
+# Proyecto 3 de Algoritmos y estructuras de datos 2.
+
+## Desarrollado por:
+### Esteban Morales 2018171928
+### Brayan Solano 2017...
